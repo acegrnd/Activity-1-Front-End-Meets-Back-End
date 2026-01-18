@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Student Registration</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="wrapper">
+
+    <div class="card">
+
+        <div class="left-panel">
+            <h1>Welcome Students</h1>
+            <p>Register your information easily.</p>
+        </div>
+
+        <div class="right-panel">
+            <h2>Student Registration</h2>
+
+            <form id="regForm">
+
+                <label>Student Name</label>
+                <input type="text" name="name" placeholder="Enter full name">
+
+                <label>Email Address</label>
+                <input type="email" name="email" placeholder="Enter email">
+
+                <label>Course</label>
+                <select id="course" name="course">
+                    <option value="">Select Course</option>
+                    <option value="BS Information Technology">BS Information Technology</option>
+                    <option value="BS Computer Engineering">BS Computer Engineering</option>
+                    <option value="BS Civil Engineering">BS Civil Engineering</option>
+                    <option value="BS Architecture">BS Architecture</option>
+                    <option value="BS Accountancy">BS Accountancy</option>
+                    <option value="BS Business Administration - Marketing Management">BS Business Administration - Marketing Management</option>
+                    <option value="BS Business Administration - Financial Management">BS Business Administration - Financial Management</option>
+                    <option value="BS Hospitality Management">BS Hospitality Management</option>
+                    <option value="BS Tourism Management">BS Tourism Management</option>
+                    <option value="BS Psychology">BS Psychology</option>
+                    <option value="BA Communication">BA Communication</option>
+                </select>
+
+
+                <button type="submit">Register</button>
+
+            </form>
+
+            <div id="message"></div>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
